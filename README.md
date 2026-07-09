@@ -3,13 +3,6 @@ order_book
 
 An OTP application
 
-Компонент	Тип процесса	Ответственность
-TCP/HTTP Listener	gen_server	Принимает подключения, auth
-User Handler	gen_server (по одному на клиента)	Сессия клиента, WebSocket/REST
-Order Book	gen_server	Стакан: bids, asks, матчинг
-Account Manager	gen_server	Балансы пользователей
-Logger	gen_server	Асинхронная запись событий
-Mnesia	База данных	Персистентность стакана и балансов
 
 order_book/
 ├── include/
